@@ -1,8 +1,15 @@
+
 # Student Result Management System (SRMS)
 
-\<p align="center">   A web-based platform for managing student academic records, examination results, and administrative activities. \</p>
+A web-based platform for managing student academic records, examination results, and administrative activities.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/PHP-Backend-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-Backend-777BB4?style=for-the-badge\&logo=php\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/HTML5-Frontend-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-Frontend-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" /> \</p>
+![PHP](https://img.shields.io/badge/PHP-Backend-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-Frontend-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+---
 
 ---
 
@@ -137,7 +144,12 @@ For larger changes, create a separate branch and submit a Pull Request for revie
 
 ## Repository
 
-\<p align="center">   \<a href="[https://github.com/smritisharma16/Student-Result-Management-System](https://github.com/smritisharma16/Student-Result-Management-System)">     \<strong>Student Result Management System – GitHub Repository\</strong>   \</a> \</p>
+[Student Result Management System – GitHub Repository](https://github.com/smritisharma16/Student-Result-Management-System)
+
+---
+**Student Result Management System**
+
+Developed as an academic web development project.
 
 ## License
 
