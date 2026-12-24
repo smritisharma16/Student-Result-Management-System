@@ -151,10 +151,13 @@ For larger changes, create a separate branch and submit a Pull Request for revie
 
 Developed as an academic web development project.
 
+
 ## License
 
 No license has currently been specified for this repository. All rights are reserved by the repository owner unless a license is added.
 
 ---
 
-\<p align="center">   \<strong>Student Result Management System\</strong>\<br/>   Developed as an academic web development project. \</p>
+**Student Result Management System**
+
+Developed as an academic web development project.
