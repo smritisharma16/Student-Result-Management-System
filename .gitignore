@@ -1,0 +1,23 @@
+# Database configuration and secrets
+includes/config.php
+.env
+.env.*
+!.env.example
+
+# Database dumps and migrations (review before publishing)
+*.sql
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.old
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
